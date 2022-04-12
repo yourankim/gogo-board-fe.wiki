@@ -8,7 +8,7 @@
 [optional footer(s)]
 ``` 
 
-* type: fix / feat / BREAKING CHANGE
+* type: fix / feat / refactor / BREAKING CHANGE
 
 ## branch 
 
@@ -17,6 +17,8 @@
 - feature/issue-n
 
 - bugfix/issue-n
+
+- refactor/issue-n
 
 ---
 
